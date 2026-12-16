@@ -4,6 +4,14 @@
 
 I’m developing my data engineering skills with **Python and SQL Server**, with a focus on incremental ingestion, data validation, and Lakehouse pipelines in **Microsoft Fabric**.
 
+## Fabric Skills I’m Learning
+
+- **Storage and architecture:** OneLake, Lakehouse vs. Warehouse, Delta Lake, and medallion architecture (bronze, silver, gold).
+- **Ingestion and orchestration:** Data Factory pipelines, Copy activity, notebooks, scheduling, incremental loads, and safe reruns.
+- **Transformations and modeling:** PySpark, Spark SQL, T-SQL, Delta `MERGE`, deduplication, fact and dimension tables, and star schemas.
+- **Operating pipelines:** Data quality tests, monitoring, troubleshooting, Delta and Spark performance, access controls, Git, and deployment pipelines.
+- **Later:** Eventstreams, Eventhouse and KQL for real-time data, plus dbt for SQL models and tests in Fabric Warehouse.
+
 ## Planned project: E-commerce Clickstream Pipeline
 
 I’m planning a batch pipeline for synthetic `page_view`, `add_to_cart`, and `purchase` events.
