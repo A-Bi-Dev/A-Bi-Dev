@@ -6,9 +6,15 @@ I work in Regulatory Affairs, where I cross-check product records against suppli
 
 I’m bringing that approach to data engineering. I practice with **SQL Server and Python**, and I’m learning how to build and validate pipelines in **Microsoft Fabric**. My focus is Lakehouse ingestion and data-quality checks, with Azure as the broader cloud platform I’m learning alongside Fabric.
 
-## Project in progress: Product Data Quality Pipeline
+## Planned project: E-commerce Clickstream Pipeline
 
-I’m starting with a small Python exercise that flags missing or invalid values in fictional product records. The next steps are to check for duplicate records, write an exception report, and test that rerunning the same input doesn’t create duplicates. Once the local checks work, I want to try the same workflow in a Fabric Lakehouse.
+I’ll start with two batches of synthetic e-commerce events and build a pipeline that handles duplicates, malformed records, and late arrivals.
+
+- **Python:** Ingest JSON batches, reject malformed records, and deduplicate by `event_id`.
+- **SQL:** Build a daily funnel that counts sessions that viewed a product, added it to their cart, and made a purchase.
+- **Microsoft Fabric:** Move the workflow into a Lakehouse using PySpark and Delta tables for raw events, validated events, and reporting.
+
+My first test: replay a batch and confirm the purchase count stays the same. Then send a late purchase and check that it updates the day the event happened.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedatefx/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@DataEng.) 
